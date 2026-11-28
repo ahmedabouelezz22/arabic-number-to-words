@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-number-to-words"
+version = "1.0.0"
+description = "Write numbers and money amounts in Arabic words (تفقيط) for contracts, invoices and receipts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ahmed Abou Elezz" }]
+keywords = ["arabic", "numbers", "tafqit", "تفقيط", "invoice", "contract"]
+
+[project.scripts]
+arabic-number-to-words = "arabic_number_to_words.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["arabic_number_to_words*"]
